@@ -1,0 +1,14 @@
+# KiCad temporary lock files
+~*.lck
+
+#KiCad local history and backups
+.history/
+#-backups/
+#.bak
+
+#KiCad local user settings
+*.kicad_prl
+
+# operating-system junk
+Thumbs.db
+.DS_Store
