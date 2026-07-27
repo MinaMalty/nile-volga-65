@@ -3,8 +3,8 @@
 
 #KiCad local history and backups
 .history/
-#-backups/
-#.bak
+*-backups/
+*.bak
 
 #KiCad local user settings
 *.kicad_prl
